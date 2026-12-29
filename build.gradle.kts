@@ -3,7 +3,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 val jvmTarget = "25"
-val micronautVersion = "5.2.10"
+val micronautVersion = "5.2.11"
 val junitJupiterVersion = "5.9.2"
 val logbackEncoderVersion = "9.0"
 val postgresqlVersion = "42.7.2"
